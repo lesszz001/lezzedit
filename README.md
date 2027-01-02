@@ -15,20 +15,20 @@
 
 <h1>✦ Editor Avançado de Itens para Minecraft ✦</h1>
 
-<p><strong>Crie armas lendárias direto na mão: nomes, cores, descrições, dano extra,<br />até 43 encantamentos em português e 50 poderes para espada, arco e besta.</strong></p>
+<p><strong>Crie armas lendárias direto na mão: nomes, cores, descrições, dano extra,<br />43 encantamentos em português e até 50 poderes para espada, arco e besta.</strong></p>
 
 <p>
   <img src="https://img.shields.io/badge/Paper-26.2_%7C_26.3_%7C_26.4_%7C_26.4.1-00D2FF?style=for-the-badge&labelColor=0D1117" alt="Paper 26.2, 26.3, 26.4 e 26.4.1" />
   <img src="https://img.shields.io/badge/Java-25-ED8B00?style=for-the-badge&labelColor=0D1117" alt="Java 25" />
   <img src="https://img.shields.io/badge/Poderes-Até_50_PT--BR-A855F7?style=for-the-badge&labelColor=0D1117" alt="Até 50 Poderes" />
-  <img src="https://img.shields.io/badge/Encantamentos-Até_43_PT--BR-3B82F6?style=for-the-badge&labelColor=0D1117" alt="Até 43 Encantamentos" />
+  <img src="https://img.shields.io/badge/Encantamentos-43_PT--BR-3B82F6?style=for-the-badge&labelColor=0D1117" alt="43 Encantamentos" />
   <img src="https://img.shields.io/badge/Permissão-lezzedit.admin-F59E0B?style=for-the-badge&labelColor=0D1117" alt="Permissão" />
 </p>
 
 <table>
   <tr>
     <td align="center" width="185"><strong>⚡ Até 50 Poderes</strong><br /><sub>9 especiais + até 41 poções</sub></td>
-    <td align="center" width="185"><strong>🔮 Até 43 Encantamentos</strong><br /><sub>PT-BR • nível 1 a 255</sub></td>
+    <td align="center" width="185"><strong>🔮 43 Encantamentos</strong><br /><sub>PT-BR • nível 1 a 255</sub></td>
     <td align="center" width="185"><strong>🏹 Espada, Arco &amp; Besta</strong><br /><sub>chance em % no impacto</sub></td>
     <td align="center" width="185"><strong>🛡️ Modo Seguro</strong><br /><sub>raio e explosão sem destruir</sub></td>
   </tr>
@@ -58,7 +58,7 @@ Escolha a versão do **LezzEdit** correspondente à versão do seu servidor **Pa
 | :---: | :--- | :---: | :---: | :---: | :---: |
 | **26.4.1** | [`lezzedit-v1.0-26.4.1.jar`](26.4.1/lezzedit-v1.0-26.4.1.jar) | **43** *(100% da 26.4.1)* | **50** *(9 esp. + 41 poções)* | ✅ Clicável | 🌟 **Mais recente** |
 | **26.4** | [`lezzedit-v1.0-26.4.jar`](26.4/lezzedit-v1.0-26.4.jar) | **43** *(100% da 26.4)* | **50** *(9 esp. + 41 poções)* | ✅ Clicável | ✅ Suportada |
-| **26.3** | [`lezzedit-v1.0-26.3.jar`](26.3/lezzedit-v1.0-26.3.jar) | **42** *(100% da 26.3)* | **45** *(9 esp. + 36 poções)* | ✅ Clicável | ✅ Suportada |
+| **26.3** | [`lezzedit-v1.0-26.3.jar`](26.3/lezzedit-v1.0-26.3.jar) | **43** *(100% da 26.3)* | **49** *(9 esp. + 40 poções)* | ✅ Clicável | ✅ Suportada |
 | **26.2** | [`lezzedit-v1.0-26.2.jar`](26.2/lezzedit-v1.0-26.2.jar) | **43** *(100% da 26.2)* | **49** *(9 esp. + 40 poções)* | ✅ Clicável | ✅ Suportada |
 
 > [!TIP]
@@ -161,7 +161,7 @@ Tudo fica reunido no comando único **`/lezzedit`**, com:
 
 ## ⚡ Poderes
 
-O **LezzEdit** reúne até **50 poderes em português** no mesmo comando (`50` na **26.4 / 26.4.1**, `49` na **26.2** e `45` na **26.3**) — aceitos com ou sem acentos ou maiúsculas.
+O **LezzEdit** reúne até **50 poderes em português** no mesmo comando (`50` na **26.4 / 26.4.1** e `49` na **26.2 / 26.3**) — aceitos com ou sem acentos ou maiúsculas.
 
 - **Funciona em espada, machado, lança, arco e besta:** ao disparar com arco ou besta, cada flecha carrega os poderes da arma mesmo se você trocar de item enquanto ela ainda está no ar.
 - **Vários poderes juntos:** uma mesma arma pode acumular vários efeitos (ex.: `raio` + `congelamento` + `arremesso`). A cada golpe ou flechada, cada poder tem sua própria chance sorteada de **`1%` a `100%`**.
@@ -187,7 +187,7 @@ Todos os poderes especiais foram pensados para uso seguro em servidores — **`r
 > **Para `fogo` e `congelar`:** como os dois últimos números são opcionais na ordem `[nível] [segundos]`, para mudar só a duração informe `1` no nível — ex.: `/lezzedit poder add fogo 40 1 10` (40% de chance por **10 segundos**).
 
 <details>
-<summary><strong>🧪 Ver todas as 41 poções aceitas no comando de poder (40 na 26.2 • 36 na 26.3 • 41 na 26.4 / 26.4.1)</strong></summary>
+<summary><strong>🧪 Ver todas as 41 poções aceitas no comando de poder (40 na 26.2 / 26.3 • 41 na 26.4 / 26.4.1)</strong></summary>
 
 <br />
 
@@ -197,8 +197,8 @@ Todos os poderes especiais foram pensados para uso seguro em servidores — **`r
 | **Controle, Debuffs e Rastreamento** | `lentidao`, `fraqueza`, `cegueira`, `escuridao`, `nausea`, `levitacao`, `fadiga`, `fome`, `ma_sorte`, `brilho` |
 | **Efeitos Especiais (1.21+)** | `infestacao`, `viscosidade`, `tecelagem`, `carga_de_vento` |
 | **Combate e Sobrevivência** | `regeneracao`, `cura_instantanea`, `forca`, `resistencia`, `resistencia_fogo`, `absorcao`, `vida_extra` |
-| **Mobilidade e Utilidade** | `velocidade`, `pressa`, `pulo_elevado`, `queda_lenta`, `graca_do_golfinho`, `invisibilidade`, `visao_noturna`, `respiracao_aquatica`, `respiracao_do_nautilo` *(26.2 e 26.4+)*, `saturacao`, `sorte`, `poder_do_canal`, `heroi_da_vila` |
-| **Presságios *(26.2 e 26.4+)*** | `mau_pressagio`, `pressagio_da_provacao`, `pressagio_de_invasao` |
+| **Mobilidade e Utilidade** | `velocidade`, `pressa`, `pulo_elevado`, `queda_lenta`, `graca_do_golfinho`, `invisibilidade`, `visao_noturna`, `respiracao_aquatica`, `respiracao_do_nautilo`, `saturacao`, `sorte`, `poder_do_canal`, `heroi_da_vila` |
+| **Presságios** | `mau_pressagio`, `pressagio_da_provacao`, `pressagio_de_invasao` |
 
 <sub>*As poções são aplicadas no inimigo atingido. Efeitos instantâneos (`dano_instantaneo` e `cura_instantanea`) ignoram o tempo em segundos.*</sub>
 
@@ -208,14 +208,14 @@ Todos os poderes especiais foram pensados para uso seguro em servidores — **`r
 
 ## 🔮 Encantamentos
 
-O **LezzEdit** libera **100% dos encantamentos oficiais do Minecraft em português** (`43` na **26.2 / 26.4 / 26.4.1** e `42` na **26.3**), permitindo:
+O **LezzEdit** libera **100% dos 43 encantamentos oficiais do Minecraft em português** em todas as versões suportadas, permitindo:
 - Ultrapassar os níveis padrão do Minecraft (de **`1` até `255`**).
 - Combinar encantamentos que normalmente entram em conflito (ex.: **Afiação + Julgamento** no mesmo item).
 - Aplicar encantamentos em qualquer item, mesmo fora da categoria comum.
 - Digitar **com ou sem acentos/maiúsculas** (tanto `Afiação` quanto `afiacao` funcionam).
 
 <details>
-<summary><strong>📋 Ver todos os 43 encantamentos aceitos (42 na 26.3 • 43 na 26.2 / 26.4 / 26.4.1)</strong></summary>
+<summary><strong>📋 Ver todos os 43 encantamentos aceitos (todas as versões)</strong></summary>
 
 <br />
 
@@ -225,7 +225,7 @@ O **LezzEdit** libera **100% dos encantamentos oficiais do Minecraft em portugu�
 | **Ferramentas e Gerais** | `eficiencia`, `toque_suave`, `fortuna`, `inquebravel`, `remendo` |
 | **Armaduras** | `protecao`, `protecao_fogo`, `peso_pena`, `protecao_explosoes`, `protecao_projeteis`, `respiracao`, `afinidade_aquatica`, `espinhos`, `passos_profundos`, `passos_gelados`, `velocidade_almas`, `passos_sorrateiros` |
 | **Arco** | `forca`, `impacto`, `chama`, `infinidade` |
-| **Tridente, Besta, Vara, Clava e Lança** | `lealdade`, `empalamento`, `correnteza`, `canalizacao`, `tiro_multiplo`, `carga_rapida`, `perfuracao`, `sorte_marinha`, `isca`, `densidade`, `ruptura`, `rajada_vento`, `estocada` *(Lança — 26.2 e 26.4+)* |
+| **Tridente, Besta, Vara, Clava e Lança** | `lealdade`, `empalamento`, `correnteza`, `canalizacao`, `tiro_multiplo`, `carga_rapida`, `perfuracao`, `sorte_marinha`, `isca`, `densidade`, `ruptura`, `rajada_vento`, `estocada` *(Lança)* |
 | **Maldições** | `maldicao_ligamento`, `maldicao_desaparecimento` |
 
 </details>
